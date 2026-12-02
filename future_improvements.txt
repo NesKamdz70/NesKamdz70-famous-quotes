@@ -1,0 +1,21 @@
+Future Improvements for Famous Quotes
+======================================
+
+1. Mobile & Small-Screen Responsiveness
+   - Stack or reposition .theme-toggle on narrow screens (@media (max-width: 600px)) so it does not overlap the header title.
+   - Collapse .search-form to a single column (1fr) on mobile screens.
+
+2. Helpful Feedback & Loading States
+   - Add loading indicators / disable buttons while fetch() requests are in flight.
+   - Include active filter values in empty-state messages and offer a quick Reset Filters action.
+   - Show a subtle warning or retry option if /api/categories fails to load.
+   - Add aria-live="polite" announcements for clipboard copy feedback.
+
+3. Ease of Use & Discoverability
+   - Show an active filter hint on the featured quote card when filters are applied.
+   - Add debounced live search or instant filtering when changing the category dropdown.
+   - Support keyboard shortcuts (e.g., R for New Random Quote when not typing in an input).
+
+4. Visual Polish & Accessibility
+   - Replace hardcoded colors in static/style.css (e.g., #fff on inputs/selects and #111827 on .btn-secondary) with CSS variables for cohesive dark mode contrast.
+   - Add a Favorite/Bookmark feature saved in localStorage.

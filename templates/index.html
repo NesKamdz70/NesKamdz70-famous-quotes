@@ -9,6 +9,7 @@
 <body>
   <main class="container">
     <header class="header">
+      <button id="theme-toggle" type="button" class="btn btn-ghost btn-sm theme-toggle" aria-label="Toggle dark mode">Dark Mode</button>
       <h1>Famous Quotes</h1>
       <p class="subtitle">Discover wisdom, inspiration, and humor from 100 well-known quotes.</p>
     </header>
@@ -18,6 +19,7 @@
       <blockquote id="quote-text" class="quote-text">Loading quote...</blockquote>
       <p id="quote-author" class="quote-author"></p>
       <div class="card-actions">
+        <button id="copy-featured-btn" type="button" class="btn btn-ghost">Copy Quote</button>
         <button id="random-btn" type="button" class="btn btn-primary">New Random Quote</button>
       </div>
     </section>
@@ -49,7 +51,10 @@
     </section>
 
     <section id="results-section" class="results-section hidden">
-      <h3 id="results-heading">Matching Quotes</h3>
+      <div class="results-header">
+        <h3 id="results-heading">Matching Quotes</h3>
+        <button id="export-csv-btn" type="button" class="btn btn-secondary btn-sm">Export to CSV</button>
+      </div>
       <ul id="results-list" class="results-list"></ul>
     </section>
   </main>
